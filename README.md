@@ -28,6 +28,10 @@ npm packages
 | [stir-template](https://github.com/mvc-works/stir-template)                  | ![npm](https://img.shields.io/npm/v/stir-template.svg?style=flat-square)               |
 | [webpack-hud](https://github.com/mvc-works/webpack-hud)                      | ![npm](https://img.shields.io/npm/v/webpack-hud.svg?style=flat-square)                 |
 
+### 构建说明
+
+使用正式 Calcit 和 `@calcit/procs` 0.49.0，重新安装依赖并构建。Respo 0.20.1、UI 0.16.7；页面内容和原发布路径保持。热更新继续输出原有错误信息。
+
 ### Develop
 
 https://github.com/calcit-lang/respo-calcit-workflow
